@@ -1,0 +1,6 @@
+{
+  "name": "The Fourth Chair",
+  "description": "The Fourth Chair: An inspirational mindfulness, spiritual wisdom, and personal reflection journey across 9 seasons and 100 episodes. Features voice audio reflections, shareable quote cards, offline episode downloads, and quiet reflection chair timers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
